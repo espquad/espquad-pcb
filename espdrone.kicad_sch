@@ -117,7 +117,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "1b32186d-e37f-42e9-a87c-3dca26edf449")
-		(property "Sheetname" "MOTORS3"
+		(property "Sheetname" "MOTOR3"
 			(at 203.2 113.5884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -128,7 +128,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "motors.kicad_sch"
+		(property "Sheetfile" "motor.kicad_sch"
 			(at 203.2 127.5846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -158,6 +158,52 @@
 		)
 	)
 	(sheet
+		(at 205.74 31.75)
+		(size 21.59 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "244126c5-4b7e-4b16-93c6-7b118b11961d")
+		(property "Sheetname" "EXPANSIONS"
+			(at 205.74 31.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "expansions.kicad_sch"
+			(at 205.74 50.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "espdrone"
+				(path "/0b163452-bc05-4daa-8cce-2dd679737dce"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 203.2 96.52)
 		(size 13.97 12.7)
 		(exclude_from_sim no)
@@ -173,7 +219,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2f258e3d-84fb-47fd-9b28-65c8e72ce1aa")
-		(property "Sheetname" "MOTORS2"
+		(property "Sheetname" "MOTOR2"
 			(at 203.2 95.8084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -184,7 +230,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "motors.kicad_sch"
+		(property "Sheetfile" "motor.kicad_sch"
 			(at 203.2 109.8046 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -275,7 +321,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9f7d6833-f8f0-492f-8d51-dee8b1039679")
-		(property "Sheetname" "MOTORS4"
+		(property "Sheetname" "MOTOR4"
 			(at 203.2 131.3684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -286,7 +332,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "motors.kicad_sch"
+		(property "Sheetfile" "motor.kicad_sch"
 			(at 203.2 145.3646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -331,7 +377,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "b25a3491-973b-4260-8e6c-e1080f9dfa4d")
-		(property "Sheetname" "MOTORS1"
+		(property "Sheetname" "MOTOR1"
 			(at 203.2 78.0284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -342,7 +388,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "motors.kicad_sch"
+		(property "Sheetfile" "motor.kicad_sch"
 			(at 203.2 92.0246 0)
 			(show_name no)
 			(do_not_autoplace no)

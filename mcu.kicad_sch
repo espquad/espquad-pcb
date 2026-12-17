@@ -2117,10 +2117,6 @@
 		(uuid "2bbc52b9-dc5c-42e4-b8af-f332e1531c02")
 	)
 	(no_connect
-		(at 189.23 102.87)
-		(uuid "3cab8833-1934-4cf2-81c1-3f0ada14cb16")
-	)
-	(no_connect
 		(at 158.75 85.09)
 		(uuid "50c713a8-58b2-49fa-8f02-c9b6a00cca8b")
 	)
@@ -2147,10 +2143,6 @@
 	(no_connect
 		(at 158.75 92.71)
 		(uuid "8cd59948-ada9-48d9-bf23-331eb3900afa")
-	)
-	(no_connect
-		(at 189.23 74.93)
-		(uuid "8e7c1b03-a192-485f-bf73-251c92916e86")
 	)
 	(no_connect
 		(at 189.23 113.03)
@@ -2270,6 +2262,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 74.93) (xy 189.23 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b276828-e725-4416-b7f7-e3de71f81019")
+	)
+	(wire
+		(pts
 			(xy 196.85 100.33) (xy 189.23 100.33)
 		)
 		(stroke
@@ -2377,6 +2379,16 @@
 			(type default)
 		)
 		(uuid "745ecd22-2e73-451b-80ef-be07cbaad737")
+	)
+	(wire
+		(pts
+			(xy 196.85 102.87) (xy 189.23 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77e24032-1738-431c-bad7-0dd273dd2326")
 	)
 	(wire
 		(pts
@@ -2972,6 +2984,30 @@
 			)
 		)
 	)
+	(global_label "RC_TX"
+		(shape input)
+		(at 196.85 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c12756fe-bd3e-4900-9a70-ae48bf553abb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.5199 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "VBAT_SENSE"
 		(shape input)
 		(at 144.78 87.63 180)
@@ -2993,6 +3029,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "RC_RX"
+		(shape input)
+		(at 196.85 102.87 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d20b8489-ed01-4850-a821-44fb9ea02c29")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.8223 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
