@@ -2141,10 +2141,6 @@
 		(uuid "7505e201-e0ee-49ec-8088-24e35ab0ee6b")
 	)
 	(no_connect
-		(at 189.23 100.33)
-		(uuid "76c02f36-fa64-4f56-bf0e-8cc02b9551d9")
-	)
-	(no_connect
 		(at 189.23 115.57)
 		(uuid "8c2e286c-94dd-4edc-adf1-7f6504bfde15")
 	)
@@ -2165,24 +2161,12 @@
 		(uuid "a477a342-f063-4ed1-95ba-8ba250b09649")
 	)
 	(no_connect
-		(at 189.23 97.79)
-		(uuid "d4f054de-0f8d-4de1-b4cc-b439d7ee8324")
-	)
-	(no_connect
-		(at 189.23 92.71)
-		(uuid "ea4a9b61-a119-4156-9c47-c3d413aa6397")
-	)
-	(no_connect
 		(at 158.75 113.03)
 		(uuid "eb0433b7-7630-4a53-a737-f1584f557196")
 	)
 	(no_connect
 		(at 189.23 95.25)
 		(uuid "f0507050-ea39-4f9f-bbfe-51165e731324")
-	)
-	(no_connect
-		(at 189.23 90.17)
-		(uuid "fc03aa45-18a3-4ff0-8121-1ddb5e2a6ce8")
 	)
 	(wire
 		(pts
@@ -2196,6 +2180,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 97.79) (xy 189.23 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "143d2bb8-4114-4e63-a90c-8c2c0c0f0214")
+	)
+	(wire
+		(pts
 			(xy 91.44 85.09) (xy 91.44 91.44)
 		)
 		(stroke
@@ -2203,6 +2197,16 @@
 			(type default)
 		)
 		(uuid "17b7ea18-586a-493b-b3a1-79f0f865dd56")
+	)
+	(wire
+		(pts
+			(xy 196.85 92.71) (xy 189.23 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aad4b3f-39f9-498e-8082-4cfa3e2ee24e")
 	)
 	(wire
 		(pts
@@ -2263,6 +2267,16 @@
 			(type default)
 		)
 		(uuid "37b1f97d-b9b9-4ca2-84fc-9ccf9bac5674")
+	)
+	(wire
+		(pts
+			(xy 196.85 100.33) (xy 189.23 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b481d76-9972-40b9-a37e-731622faf5f5")
 	)
 	(wire
 		(pts
@@ -2483,6 +2497,16 @@
 			(type default)
 		)
 		(uuid "9bf0e123-7949-4bc6-b429-bc336d292c93")
+	)
+	(wire
+		(pts
+			(xy 196.85 90.17) (xy 189.23 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5803853-4868-49ed-a505-63782baa6e97")
 	)
 	(wire
 		(pts
@@ -2828,9 +2852,9 @@
 			)
 		)
 	)
-	(global_label "SCL"
+	(global_label "IMU_SDO"
 		(shape input)
-		(at 196.85 77.47 0)
+		(at 196.85 100.33 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2838,9 +2862,9 @@
 			)
 			(justify left)
 		)
-		(uuid "8dd3b915-ff79-48a5-9adf-be8f89a186c5")
+		(uuid "6f2f393c-41b9-49e0-8a8f-f0969ab6f3ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 211.2651 77.47 0)
+			(at 207.9995 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2852,7 +2876,55 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "IMU_INT2"
+		(shape input)
+		(at 196.85 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91a0db0d-e1d1-41be-8d30-fd99dd9ea69a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.3019 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_CS"
+		(shape input)
+		(at 196.85 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "95d0b280-d248-4366-b0ac-635c9fc61c37")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.3019 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_SDA"
 		(shape input)
 		(at 196.85 85.09 0)
 		(fields_autoplaced yes)
@@ -2862,9 +2934,33 @@
 			)
 			(justify left)
 		)
-		(uuid "baa3e674-7d9f-4abb-888d-328d326fc372")
+		(uuid "a4633a0a-b1ae-4baa-9e95-e4eb84cb0c85")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 211.2651 85.09 0)
+			(at 208.3019 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IMU_INT1"
+		(shape input)
+		(at 196.85 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "acaa50b8-ca1f-453e-8ee4-d84f4083fc91")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.3019 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2945,6 +3041,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "IMU_SCL"
+		(shape input)
+		(at 196.85 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eb091763-3258-4337-a1d5-37c6e4de0cf3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.3019 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -3053,7 +3173,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 207.01 105.41 270)
+		(at 207.01 105.41 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3061,10 +3181,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1c919625-700b-4307-8cbe-4c5488608992")
 		(property "Reference" "R14"
-			(at 207.01 99.06 90)
+			(at 207.01 108.458 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3074,7 +3193,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 207.01 101.6 90)
+			(at 207.01 110.998 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3084,7 +3203,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 207.01 103.632 90)
+			(at 207.01 107.188 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
