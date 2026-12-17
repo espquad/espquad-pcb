@@ -5,6 +5,214 @@
 	(uuid "0b163452-bc05-4daa-8cce-2dd679737dce")
 	(paper "A4")
 	(lib_symbols)
+	(global_label "PWM3"
+		(shape input)
+		(at 203.2 120.65 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "507426ba-0494-4a84-b293-1f4d84f1c907")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.8325 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PWM2"
+		(shape input)
+		(at 203.2 102.87 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9a141d58-c2a6-4ca4-89d2-e9f7dfbd9d9c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.8325 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PWM1"
+		(shape input)
+		(at 203.2 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a6515635-d63b-4b0e-9d38-797b6df762ee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.8325 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PWM4"
+		(shape input)
+		(at 203.2 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c936ee9a-63ce-4243-a3cf-0458997f1ab3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.8325 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 114.3)
+		(size 13.97 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1b32186d-e37f-42e9-a87c-3dca26edf449")
+		(property "Sheetname" "MOTORS3"
+			(at 203.2 113.5884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motors.kicad_sch"
+			(at 203.2 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM" input
+			(at 203.2 120.65 180)
+			(uuid "ca4e9613-81da-4756-ac32-a16b75721ec9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "espdrone"
+				(path "/0b163452-bc05-4daa-8cce-2dd679737dce"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 96.52)
+		(size 13.97 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2f258e3d-84fb-47fd-9b28-65c8e72ce1aa")
+		(property "Sheetname" "MOTORS2"
+			(at 203.2 95.8084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motors.kicad_sch"
+			(at 203.2 109.8046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM" input
+			(at 203.2 102.87 180)
+			(uuid "03979960-6cd2-4c6f-a228-f5f634aee6f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "espdrone"
+				(path "/0b163452-bc05-4daa-8cce-2dd679737dce"
+					(page "6")
+				)
+			)
+		)
+	)
 	(sheet
 		(at 121.92 127)
 		(size 27.94 21.59)
@@ -52,8 +260,64 @@
 		)
 	)
 	(sheet
+		(at 203.2 132.08)
+		(size 13.97 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9f7d6833-f8f0-492f-8d51-dee8b1039679")
+		(property "Sheetname" "MOTORS4"
+			(at 203.2 131.3684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "motors.kicad_sch"
+			(at 203.2 145.3646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM" input
+			(at 203.2 138.43 180)
+			(uuid "4d2ceb38-fc94-41ba-980a-1ee8a2f2a022")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "espdrone"
+				(path "/0b163452-bc05-4daa-8cce-2dd679737dce"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 203.2 78.74)
-		(size 36.83 30.48)
+		(size 13.97 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -67,7 +331,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "b25a3491-973b-4260-8e6c-e1080f9dfa4d")
-		(property "Sheetname" "MOTORS"
+		(property "Sheetname" "MOTORS1"
 			(at 203.2 78.0284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79,7 +343,7 @@
 			)
 		)
 		(property "Sheetfile" "motors.kicad_sch"
-			(at 203.2 109.8046 0)
+			(at 203.2 92.0246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87,6 +351,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "PWM" input
+			(at 203.2 85.09 180)
+			(uuid "9e6ff13a-ef16-4c81-84c9-4504f1fdc176")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

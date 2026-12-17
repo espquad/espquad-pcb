@@ -416,7 +416,7 @@
         "uuid": "0b163452-bc05-4daa-8cce-2dd679737dce"
       }
     ],
-    "used_designators": "CN1,U3,L1,#PWR2-9,C1-7,R1-4",
+    "used_designators": "Q1-4,CN1,U1-3,D1-4,L1,#PWR1-17,C1-11,R1-12,J1-4,F1",
     "variants": []
   },
   "sheets": [
@@ -430,7 +430,7 @@
     ],
     [
       "b25a3491-973b-4260-8e6c-e1080f9dfa4d",
-      "MOTORS"
+      "MOTORS1"
     ],
     [
       "d2efc4a9-97f2-4caa-a1f6-449d1092236d",
@@ -439,6 +439,18 @@
     [
       "56b301ff-80a1-4c72-8a42-04bc52157a6a",
       "POWER"
+    ],
+    [
+      "2f258e3d-84fb-47fd-9b28-65c8e72ce1aa",
+      "MOTORS2"
+    ],
+    [
+      "1b32186d-e37f-42e9-a87c-3dca26edf449",
+      "MOTORS3"
+    ],
+    [
+      "9f7d6833-f8f0-492f-8d51-dee8b1039679",
+      "MOTORS4"
     ]
   ],
   "text_variables": {},
