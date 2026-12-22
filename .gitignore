@@ -1,2 +1,5 @@
 # KiCad lock files
 *.lck
+
+# KiCad automatic backups
+espdrone-backups/
