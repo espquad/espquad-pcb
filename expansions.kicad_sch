@@ -1709,9 +1709,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2297459b-a949-4ff5-90eb-6aae342199fe")
@@ -1726,7 +1726,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
+		(property "Value" "VIDEO"
 			(at 97.79 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1896,9 +1896,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5695adb4-35fa-4c55-8208-b880fb362ef6")
@@ -2168,7 +2168,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 72.6948 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2326,7 +2326,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 66.04 107.442 90)
 			(hide yes)
 			(show_name no)
