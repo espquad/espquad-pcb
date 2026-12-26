@@ -2864,7 +2864,7 @@
 			)
 		)
 	)
-	(global_label "IMU_SDO"
+	(global_label "RC_TX"
 		(shape input)
 		(at 196.85 100.33 0)
 		(fields_autoplaced yes)
@@ -2876,7 +2876,7 @@
 		)
 		(uuid "6f2f393c-41b9-49e0-8a8f-f0969ab6f3ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 207.9995 100.33 0)
+			(at 205.5199 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2888,7 +2888,7 @@
 			)
 		)
 	)
-	(global_label "IMU_INT2"
+	(global_label "IMU_INT1"
 		(shape input)
 		(at 196.85 92.71 0)
 		(fields_autoplaced yes)
@@ -2912,7 +2912,7 @@
 			)
 		)
 	)
-	(global_label "IMU_CS"
+	(global_label "IMU_INT2"
 		(shape input)
 		(at 196.85 97.79 0)
 		(fields_autoplaced yes)
@@ -2960,7 +2960,7 @@
 			)
 		)
 	)
-	(global_label "IMU_INT1"
+	(global_label "IMU_SDO"
 		(shape input)
 		(at 196.85 90.17 0)
 		(fields_autoplaced yes)
@@ -2972,7 +2972,7 @@
 		)
 		(uuid "acaa50b8-ca1f-453e-8ee4-d84f4083fc91")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 208.3019 90.17 0)
+			(at 207.9995 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2984,7 +2984,7 @@
 			)
 		)
 	)
-	(global_label "RC_TX"
+	(global_label "IMU_CS"
 		(shape input)
 		(at 196.85 74.93 0)
 		(fields_autoplaced yes)
@@ -2996,7 +2996,7 @@
 		)
 		(uuid "c12756fe-bd3e-4900-9a70-ae48bf553abb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 205.5199 74.93 0)
+			(at 206.669 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
