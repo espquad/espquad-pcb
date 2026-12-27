@@ -2201,6 +2201,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C15850"
+			(at 73.66 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f588bc47-5cea-4b5a-9b4f-5d2df2ec68c5")
 		)
@@ -2349,6 +2360,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 66.04 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C17477"
 			(at 66.04 109.22 0)
 			(hide yes)
 			(show_name no)
