@@ -1737,7 +1737,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.15sqmm_1x02_P4mm_D0.5mm_OD1.5mm_Relief"
+		(property "Footprint" "espdrone:WirePads_Video_1x02_P2.7mm"
 			(at 95.25 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -1793,7 +1793,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ced4b70-57ab-4e7f-8014-3afb123d3acb")
@@ -1922,7 +1922,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.1sqmm_1x04_P3.6mm_D0.4mm_OD1mm_Relief"
+		(property "Footprint" "espdrone:WirePads_RC_1x04_P2.2mm"
 			(at 58.42 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -2300,9 +2300,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cdfb7c3a-fbeb-4e9c-a47c-2344262f360b")
