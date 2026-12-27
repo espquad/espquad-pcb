@@ -3,3 +3,6 @@
 
 # KiCad automatic backups
 espdrone-backups/
+
+# KiCad local history (separate git repository)
+.history/
